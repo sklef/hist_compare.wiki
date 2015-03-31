@@ -1,4 +1,4 @@
-`compare` method returns the following structure:
+`compare` method returns the following (Comparison Result) dict-object:
 
 ```
 {
